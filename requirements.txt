@@ -1,1 +1,9 @@
-# Specify Python package requirements for your project here (e.g., Mako==1.1.1). If your project doesn't require these, you can leave this file unchanged or delete it.
+# Specify Python package requirements for your project here:
+streamlit
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+beautifulsoup4
+requests
